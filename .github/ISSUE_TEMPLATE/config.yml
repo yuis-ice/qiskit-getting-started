@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 GitHub Discussions
+    url: https://github.com/yuis-ice/qiskit-getting-started/discussions
+    about: Ask questions and discuss quantum computing topics with the community
+  - name: 📚 Qiskit Documentation
+    url: https://qiskit.org/documentation/
+    about: Official Qiskit documentation and tutorials
+  - name: 📖 Qiskit Textbook
+    url: https://qiskit.org/textbook/
+    about: Learn quantum computing with the Qiskit textbook
+  - name: 🌐 IBM Quantum Community
+    url: https://quantum-computing.ibm.com/
+    about: Join the larger IBM Quantum community
+  - name: 💡 General Questions
+    url: https://github.com/yuis-ice/qiskit-getting-started/discussions/categories/q-a
+    about: Ask general questions about quantum computing and this project
